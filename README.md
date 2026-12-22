@@ -1,49 +1,55 @@
-# Hey 👋, I'm Prabhav!
+<div align="center">
 
-I am an experienced backend engineer with over three years of expertise in designing and implementing scalable server-side solutions. My work spans across architecting robust systems, optimizing operations, and enhancing user experiences through innovative features and efficient data management. I have led the development of critical infrastructure, including inventory systems, media management solutions, and activity logging frameworks, ensuring seamless functionality and reliability.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=2F81F7&center=true&vCenter=true&width=700&lines=Hi,+I'm+Prabhav;Backend+Engineer+%E2%80%A2+6+years;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+Ruby+on+Rails+%E2%80%A2+AWS;Telematics+data+pipelines+%E2%80%A2+Event-driven+systems" alt="Hi, I'm Prabhav. Backend Engineer, 6 years. Java, Spring Boot, Ruby on Rails, AWS." />
 
-My technical skills include proficiency in Java, Spring Boot, Python, and PostgreSQL, complemented by a strong foundation in data structures and algorithms. I am passionate about building efficient, high-performance solutions and continuously honing my skills in backend development.
+</div>
 
-## Technical Skills
+### 🚀 About me
 
-<table>
-  <tr>
-    <th>Back End and DBMS</th>
-    <th>App Development</th>
-    <th>Language</th>
-    <th>Cloud Platforms</th>
-    <th>Other Skills</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/graphql/graphql-plain.svg" alt="GraphQL" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-plain.svg" alt="PostgreSQL" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/maven/maven-plain.svg" alt="Maven" width="40" height="40"/>
-    </td>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original-wordmark.svg" alt="Spring Boot" width="40" height="40"/>
-    </td>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-    </td>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/heroku/heroku-plain.svg" alt="Heroku" width="40" height="40"/>
-    </td>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jira/jira-original.svg" alt="JIRA" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original.svg" alt="Intellij" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/thealgorithms/thealgorithms-plain-wordmark.svg" alt="Algorithms and Data Structure" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" alt="Postman" width="40" height="40"/>
-    </td>
-  </tr>
-</table>
+Founding engineer at **Flexcar (Avis Budget Group)**, building the systems that bring vehicle telematics data in from devices and turn it into something operations teams can act on.
 
+- 📡 Vendor-agnostic pipelines for trips, GPS and vehicle-health data from several telematics providers
+- ⚙️ Event-driven services on Amazon SQS, with retries and dead-letter queues
+- 🔭 Observability and production reliability: metrics, tracing and alerting
+- 🤖 Building with Claude Code (including custom skills I've written), Cursor and Codex
 
-## Connect with me:
+### 🛠️ Tech stack
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" title="Java" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="Spring Boot" title="Spring Boot" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/hibernate/hibernate-original.svg" alt="Hibernate" title="Hibernate" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ruby/ruby-original.svg" alt="Ruby" title="Ruby" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rails/rails-plain.svg" alt="Ruby on Rails" title="Ruby on Rails" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS" title="AWS" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" title="Kubernetes" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg" alt="Grafana" title="Grafana" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sentry/sentry-original.svg" alt="Sentry" title="Sentry" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/claudecode/claudecode-original.svg" alt="Claude Code" title="Claude Code" width="40" height="40"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cursor/cursor-original.svg" alt="Cursor" title="Cursor" width="40" height="40"/>
+</p>
+
+### 📈 GitHub activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=prabhavpandey19&theme=dark&hide_border=true" />
+    <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=prabhavpandey19&theme=default&hide_border=true" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prabhavpandey19/prabhavpandey19/output/github-snake-dark.svg" />
+    <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/prabhavpandey19/prabhavpandey19/output/github-snake.svg" />
+  </picture>
+</p>
+
+### 📫 Connect with me
+
 <p align="left">
   <a href="https://www.linkedin.com/in/prabhav-kumar-pandey/" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/e/e9/Linkedin_icon.svg" alt="LinkedIn" height="30" width="40" /></a>
   <a href="mailto:prabhav.mau@gmail.com" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" alt="Email" height="30" width="40" /></a>
