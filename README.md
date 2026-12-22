@@ -1,50 +1,46 @@
-# Hey 👋, I'm Prabhav!
+## Hi, I'm Prabhav 👋
 
-I am an experienced backend engineer with over three years of expertise in designing and implementing scalable server-side solutions. My work spans across architecting robust systems, optimizing operations, and enhancing user experiences through innovative features and efficient data management. I have led the development of critical infrastructure, including inventory systems, media management solutions, and activity logging frameworks, ensuring seamless functionality and reliability.
+```java
+public class Prabhav {
 
-My technical skills include proficiency in Java, Spring Boot, Python, and PostgreSQL, complemented by a strong foundation in data structures and algorithms. I am passionate about building efficient, high-performance solutions and continuously honing my skills in backend development.
+    String role       = "Backend Engineer (SDE II)";
+    String company    = "Flexcar (Avis Budget Group)";
+    int    experience = 6; // years; founding engineer since 2022
 
-## Technical Skills
+    List<String> focusAreas = List.of(
+        "Telematics data pipelines",
+        "Event-driven systems",
+        "PostgreSQL performance",
+        "Observability and production reliability"
+    );
 
-<table>
-  <tr>
-    <th>Back End and DBMS</th>
-    <th>App Development</th>
-    <th>Language</th>
-    <th>Cloud Platforms</th>
-    <th>Other Skills</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/graphql/graphql-plain.svg" alt="GraphQL" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-plain.svg" alt="PostgreSQL" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/maven/maven-plain.svg" alt="Maven" width="40" height="40"/>
-    </td>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original-wordmark.svg" alt="Spring Boot" width="40" height="40"/>
-    </td>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-    </td>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/heroku/heroku-plain.svg" alt="Heroku" width="40" height="40"/>
-    </td>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jira/jira-original.svg" alt="JIRA" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original.svg" alt="Intellij" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/thealgorithms/thealgorithms-plain-wordmark.svg" alt="Algorithms and Data Structure" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" alt="Postman" width="40" height="40"/>
-    </td>
-  </tr>
-</table>
+    List<String> buildsWith = List.of(
+        "Java", "Spring Boot", "Hibernate", "Ruby on Rails", "Python",
+        "PostgreSQL", "PostGIS", "Amazon Redshift", "Amazon SQS",
+        "AWS", "Kubernetes", "Grafana", "Sentry"
+    );
 
+    List<String> aiTools = List.of("Claude Code", "Cursor", "Codex");
+}
+```
 
-## Connect with me:
-<p align="left">
-  <a href="https://www.linkedin.com/in/prabhav-kumar-pandey/" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/e/e9/Linkedin_icon.svg" alt="LinkedIn" height="30" width="40" /></a>
-  <a href="mailto:prabhav.mau@gmail.com" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" alt="Email" height="30" width="40" /></a>
-</p>
+### 🛠️ Stack
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-D30001?style=flat-square&logo=rubyonrails&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Amazon SQS](https://img.shields.io/badge/Amazon_SQS-FF4F8B?style=flat-square)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
+![Codex](https://img.shields.io/badge/Codex-412991?style=flat-square)
+
+### 📫 Reach me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/prabhav-kumar-pandey/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:prabhav.mau@gmail.com)
