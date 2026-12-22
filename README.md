@@ -1,50 +1,52 @@
-# Hey 👋, I'm Prabhav!
+<h1 align="center">Prabhav Kumar Pandey</h1>
+<p align="center">Backend Engineer · Founding engineer at Flexcar (Avis Budget Group)</p>
 
-I am an experienced backend engineer with over three years of expertise in designing and implementing scalable server-side solutions. My work spans across architecting robust systems, optimizing operations, and enhancing user experiences through innovative features and efficient data management. I have led the development of critical infrastructure, including inventory systems, media management solutions, and activity logging frameworks, ensuring seamless functionality and reliability.
-
-My technical skills include proficiency in Java, Spring Boot, Python, and PostgreSQL, complemented by a strong foundation in data structures and algorithms. I am passionate about building efficient, high-performance solutions and continuously honing my skills in backend development.
-
-## Technical Skills
-
-<table>
-  <tr>
-    <th>Back End and DBMS</th>
-    <th>App Development</th>
-    <th>Language</th>
-    <th>Cloud Platforms</th>
-    <th>Other Skills</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/graphql/graphql-plain.svg" alt="GraphQL" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-plain.svg" alt="PostgreSQL" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/maven/maven-plain.svg" alt="Maven" width="40" height="40"/>
-    </td>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original-wordmark.svg" alt="Spring Boot" width="40" height="40"/>
-    </td>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-    </td>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/heroku/heroku-plain.svg" alt="Heroku" width="40" height="40"/>
-    </td>
-    <td align="center">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jira/jira-original.svg" alt="JIRA" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/intellij/intellij-original.svg" alt="Intellij" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/thealgorithms/thealgorithms-plain-wordmark.svg" alt="Algorithms and Data Structure" width="40" height="40"/>
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" alt="Postman" width="40" height="40"/>
-    </td>
-  </tr>
-</table>
-
-
-## Connect with me:
-<p align="left">
-  <a href="https://www.linkedin.com/in/prabhav-kumar-pandey/" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/e/e9/Linkedin_icon.svg" alt="LinkedIn" height="30" width="40" /></a>
-  <a href="mailto:prabhav.mau@gmail.com" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" alt="Email" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/prabhav-kumar-pandey/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="mailto:prabhav.mau@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
+
+---
+
+### ⚡ Highlights
+
+| Area | What I've done |
+|:--|:--|
+| 🏗️ **Zero to one** | Founding engineer on a vehicle inventory and fleet-management platform, from the first commit to production |
+| 📡 **Telematics data** | One vendor-agnostic pipeline for trips, GPS and vehicle-health data from several telematics providers |
+| ⬆️ **Platform upgrades** | Led Java and Spring Boot upgrades to the latest releases with zero production regressions |
+| ⚙️ **Event-driven systems** | Moved service-to-service traffic onto Amazon SQS for durable, retry-safe delivery |
+| 🔭 **Reliability** | Metrics, tracing and alerting that catch production issues before users notice |
+
+### 🧰 Toolbox
+
+**Languages & frameworks**<br/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
+<img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="Hibernate"/>
+<img src="https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&logo=ruby&logoColor=white" alt="Ruby"/>
+<img src="https://img.shields.io/badge/Ruby_on_Rails-D30001?style=for-the-badge&logo=rubyonrails&logoColor=white" alt="Ruby on Rails"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven"/>
+
+**Data & messaging**<br/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/PostGIS-336791?style=for-the-badge" alt="PostGIS"/>
+<img src="https://img.shields.io/badge/Amazon_Redshift-8C4FFF?style=for-the-badge" alt="Amazon Redshift"/>
+<img src="https://img.shields.io/badge/Amazon_SQS-FF4F8B?style=for-the-badge" alt="Amazon SQS"/>
+
+**Cloud & operations**<br/>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS"/>
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/>
+<img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana"/>
+<img src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white" alt="Sentry"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+
+**AI coding tools**<br/>
+<img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code"/>
+<img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor"/>
+<img src="https://img.shields.io/badge/Codex-412991?style=for-the-badge" alt="Codex"/>
+
+---
+
+<p align="center"><i>Data structures & algorithms · System design · Distributed systems · REST APIs</i></p>
